@@ -1,0 +1,14 @@
+{
+  "flavor": "wago",
+  "channel": "beta",
+  "shellApi": 1,
+  "version": "2.26.0-beta.2",
+  "sha256": "65d82007a48c5d001471f0eb30d5d6eed43c9498c08ce7ea36351d72adfe0f96",
+  "contentSha256": "f6782f7b48a5c3ae664a2291c7d8b9b51d57125ddb1cf829eac4eab63675fe4d",
+  "urls": [
+    "https://github.com/WowUp/wowup-bundles/releases/download/wago-2.26.0-beta.2/wago-2.26.0-beta.2-65d82007a48c5d001471f0eb30d5d6eed43c9498c08ce7ea36351d72adfe0f96.zip"
+  ],
+  "rolloutPercent": 100,
+  "revoked": [],
+  "issuedAt": "2026-12-11T06:48:51.937Z"
+}
