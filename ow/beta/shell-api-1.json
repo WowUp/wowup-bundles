@@ -2,15 +2,15 @@
   "flavor": "ow",
   "channel": "beta",
   "shellApi": 1,
-  "version": "2.26.0",
-  "sha256": "38bdf8dfa866bd84e02cd464f371f132f721eb9a32feaf8c6f0e28764a472319",
-  "contentSha256": "75d6e80eaf8a55aa9d1162187d9465bd98787a5f4673e0be879e3ebe72623d30",
+  "version": "2.27.0-beta.1",
+  "sha256": "24c0004ef747f746ec611a709693c0ea0af63f2972bdb7937cca34ab879c19de",
+  "contentSha256": "570bd53c80f6ac0b931429c633598df671119c56d7d55f65b467a4d4858f3495",
   "urls": [
-    "https://github.com/WowUp/wowup-bundles/releases/download/ow-2.26.0/ow-2.26.0-38bdf8dfa866bd84e02cd464f371f132f721eb9a32feaf8c6f0e28764a472319.zip"
+    "https://github.com/WowUp/wowup-bundles/releases/download/ow-2.27.0-beta.1/ow-2.27.0-beta.1-24c0004ef747f746ec611a709693c0ea0af63f2972bdb7937cca34ab879c19de.zip"
   ],
   "rolloutPercent": 100,
   "revoked": [],
-  "issuedAt": "2026-12-11T18:09:04.406Z",
+  "issuedAt": "2026-12-18T16:32:04.297Z",
   "keyId": "2026-a",
-  "signature": "2R9qwtbQfCDQZ7rnN4KiZCypNpobKBGp6yuDPHkboxJO2YrW7Ofal2RsJICJZ2MEj1E5gQihgCXbmWdXjJTPAw=="
+  "signature": "FJJUp6WRz0HKmgm5XIB5Icata1RiXh8OBCiJW0OIuaCkVlGnvuXjwbEZsY0K3aQc9ne9E9z/MdnlsO3O08q7DA=="
 }

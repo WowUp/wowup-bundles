@@ -1,0 +1,14 @@
+{
+  "flavor": "ow",
+  "channel": "beta",
+  "shellApi": 1,
+  "version": "2.27.0-beta.1",
+  "sha256": "24c0004ef747f746ec611a709693c0ea0af63f2972bdb7937cca34ab879c19de",
+  "contentSha256": "570bd53c80f6ac0b931429c633598df671119c56d7d55f65b467a4d4858f3495",
+  "urls": [
+    "https://github.com/WowUp/wowup-bundles/releases/download/ow-2.27.0-beta.1/ow-2.27.0-beta.1-24c0004ef747f746ec611a709693c0ea0af63f2972bdb7937cca34ab879c19de.zip"
+  ],
+  "rolloutPercent": 100,
+  "revoked": [],
+  "issuedAt": "2026-12-18T16:31:58.855Z"
+}
