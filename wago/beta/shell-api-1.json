@@ -2,15 +2,15 @@
   "flavor": "wago",
   "channel": "beta",
   "shellApi": 1,
-  "version": "2.27.0-beta.2",
-  "sha256": "2122d6eb9a7ca8e82fd6f03638163d2ceb4e58fd5d07c4eb954b8afcd30133d4",
-  "contentSha256": "c98eb0501d475d5bd22eeb8620c21812f7590fb5280e1bdc52b35406bf57e96a",
+  "version": "2.27.0-beta.3",
+  "sha256": "002fba8ec31873b0d0f85c5432d26a0ceb2bd70783aaebae4587284dd9faee5d",
+  "contentSha256": "022d8fcf1eb4e050de913f5fa5bebd853f15bcd6e632f3956bcc8eadb73ea528",
   "urls": [
-    "https://github.com/WowUp/wowup-bundles/releases/download/wago-2.27.0-beta.2/wago-2.27.0-beta.2-2122d6eb9a7ca8e82fd6f03638163d2ceb4e58fd5d07c4eb954b8afcd30133d4.zip"
+    "https://github.com/WowUp/wowup-bundles/releases/download/wago-2.27.0-beta.3/wago-2.27.0-beta.3-002fba8ec31873b0d0f85c5432d26a0ceb2bd70783aaebae4587284dd9faee5d.zip"
   ],
   "rolloutPercent": 100,
   "revoked": [],
-  "issuedAt": "2026-12-27T18:09:17.247Z",
+  "issuedAt": "2027-01-01T22:40:56.106Z",
   "keyId": "2026-a",
-  "signature": "QM4q5wncMix7hIr4QMzgje3mms7yxOHQdpKSPOiGImZKWHIh6FJYzkQdUJ7swFUS9EGjqxI4byEI9kUi2dJXAg=="
+  "signature": "iJOD4t62shLCdellG8wGBMSoS4ziTDu14rIzWL5oRWkMaftzSHZ5tjs3yDxUxo2ElsaZoUS7akZqqPdNyk7mCw=="
 }
